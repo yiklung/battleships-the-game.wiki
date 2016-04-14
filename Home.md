@@ -13,8 +13,6 @@ Team Members:
 |[Lists of functional issues](#functionissue)
 | [Do and don'ts of both player and game system.](#do)
 
-Title: battleships-the-game
-
 <a name="description"/>
 # List of Battleships file and description 
 ## bin folder
