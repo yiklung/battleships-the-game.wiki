@@ -56,6 +56,8 @@ src folder store the code file of the controller and result of the action of the
 * Tile.vb - Tile.vb file contents the code of the tile.
 * TileView.vb - TileView.vb file contents the code of view the tile.
 
+**src folder**
+
 *******
 
 * DelopymentController.vb - DelopymentController.vb file contents the code of the delopyment of controll.
